@@ -1,6 +1,6 @@
-# EDOMI-LBS19000898 – Tageslichtberechnung HCL Sonnenaufgang/Sonnenuntergang
+# EDOMI-LBS19002717 – Tageslichtberechnung HCL Sonnenaufgang/Sonnenuntergang
 
-EDOMI Logikbaustein **19000898** – berechnet die Farbtemperatur (Kelvin) aus
+EDOMI Logikbaustein **19002717** – berechnet die Farbtemperatur (Kelvin) aus
 **6 frei definierbaren Stützpunkten** über den Tagesverlauf, mit weicher
 Kosinus-Überblendung zwischen den Punkten (Human Centric Lighting).
 
@@ -137,7 +137,7 @@ werden.
 
 ## Installation
 
-1. Datei `19000898_lbs.php` herunterladen.
+1. Datei `19002717_lbs.php` herunterladen.
 2. EDOMI → Logikbausteine → Import → Datei auswählen.
 3. Baustein in eine Logikseite ziehen, Eingänge/Ausgänge verknüpfen.
 
